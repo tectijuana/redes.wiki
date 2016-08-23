@@ -1,4 +1,5 @@
 Tambien denomidado conmutador o interruptor, es un dispositivo analógico utilizado mayormente en redes de área local (LAN).
+
 ![](http://www.definicionabc.com/wp-content/uploads/switch.jpg)
 
 la funcion primordial del Switch es Interconectar varios dispositivos de red, evaluando las direcciones IP y MAC para asi redireccionar cada paquete hacia el equipo que lo necesita(el equipo que envio la solicitud).
