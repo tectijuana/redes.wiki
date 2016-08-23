@@ -7,3 +7,4 @@ Los cortafuegos pueden ser implementados en hardware o software, o en una combin
 Un cortafuegos correctamente configurado añade una protección necesaria a la red, pero que en ningún caso debe considerarse suficiente. La seguridad informática abarca más ámbitos y más niveles de trabajo y protección.
 
 Referencia:
+https://es.wikipedia.org/wiki/Cortafuegos_%28inform%C3%A1tica%29
