@@ -1,0 +1,5 @@
+
+Switching IP de nivel 3 OSI es equivalente al enrutado TCP/IP. En esta capa se encuentra el protocolo IP y es la encargada del enrutamiento y de dirigir los paquetes IP de una red a otra. Normalmente los “routers”se encuentran en esta capa. El protocolo ARP (Address ResolutionProtocol) es el que se utiliza para asignar direcciones IP a direcciones MAC. La función router es incluida en el hardware de los switches. De esta forma se consigue una enorme mejora en el rendimiento comparando un switch operando a nivel 3 y esta misma función realizada por un router normal. Un switch de nivel 3 puede trabajar a mas de 10 veces la velocidad de un router tradicional.
+Este tipo de switchpreviene el colapso de la red, ante la presencia de descargas de broadcast y manejan eficientemente el trafico multicast. 
+
+@https://es.scribd.com/doc/16000888/SWITCHES-DE-CAPA-3
