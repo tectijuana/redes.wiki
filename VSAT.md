@@ -7,7 +7,9 @@ El satélite envía y recibe señales desde un ordenador de la estación de tier
 ###**Características**
 
 -Acceso fácil y a bajo coste a las ventajas de los servicios de telecomunicación vía satélite.
+
 -Adaptabilidad a las necesidades específicas de cada usuario (permitiendo enlaces asimétricos y distintos anchos de banda en función de cada estación).
+
 -En su tipología más extendida la red puede tener gran densidad (hasta 1.000 estaciones) y está controlada por una estación central llamada HUB que organiza el tráfico entre terminales y optimiza el acceso a la capacidad del satélite.
 
 
