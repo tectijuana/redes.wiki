@@ -13,4 +13,5 @@ Uso casi exclusico para Linux, en Windows algunas aplicaciones pueden abrirlo.
 
 - Algunos troyanos utilizan este puerto 
 
-@http://www.auditmypc.com/tcp-port-22.asp
+http://www.auditmypc.com/tcp-port-22.asp
+http://www.speedguide.net/port.php?port=22
