@@ -12,3 +12,5 @@ Uso casi exclusico para Linux, en Windows algunas aplicaciones pueden abrirlo.
 + Puede ser utilizado como un túnel cifrado para la comunicación segura de prácticamente cualquier servicio 
 
 - Algunos troyanos utilizan este puerto 
+
+@http://www.auditmypc.com/tcp-port-22.asp
